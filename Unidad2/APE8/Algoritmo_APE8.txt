@@ -1,0 +1,96 @@
+Algoritmo_APE8
+Inicio
+//DESCRIPCIÓN DE PASOS A SEGUIR:
+//1. Definir la constante simbolica PI.
+//2. Leer la coordenada (x;y) como texto o la palabra salir.
+//3. Recorrer el texto para separar x, y.
+//4. Validar y convertir el texto a numeros.
+//5. Calcular la distancia (geox) y el angulo.
+//6. Determinar el rumbo (geoy).
+//7. Mostrar el resultado y repetir hasta que el usuario escriba salir.
+
+//Definicion de constantes simbolicas
+PI = 3.1416 ;
+
+//Estructura repetitiva
+Hacer
+Escribir "Ingrese la coordenada (x;y) o salir: " ;
+Leer coordenada ;
+
+Si coordenada != "salir" entonces ;
+
+//Separar x, y recorriendo el texto
+valorx = "" ;
+valory = "" ;
+separadores = 0 ;
+Para i = 0 hasta longitud de coordenada - 1 ;
+Segun coordenada[i] ;
+Caso "(", ")", " " :
+//No se guardan
+Caso ";" :
+separadores = separadores + 1 ;
+De otro modo :
+caracter = coordenada[i] ;
+Si caracter == "," entonces ;
+caracter = "." ;
+FinSi ;
+Si separadores == 0 entonces ;
+valorx = valorx + caracter ;
+Sino ;
+valory = valory + caracter ;
+FinSi ;
+FinSegun ;
+FinPara ;
+
+//Validacion
+Si (separadores == 1) Y (valorx != "") Y (valory != "") entonces ;
+numerox = ConvertirANumero(valorx) ;
+numeroy = ConvertirANumero(valory) ;
+
+//Calculo de la distancia
+geox = (numerox * numerox + numeroy * numeroy) ^ 0.5 ;
+
+Si geox == 0 entonces ;
+Escribir "El punto esta en el origen, no tiene rumbo" ;
+Sino ;
+
+//Calculo del angulo en grados
+Si numeroy == 0 entonces ;
+angulo = 90 ;
+Sino ;
+Si numerox == 0 entonces ;
+angulo = 0 ;
+Sino ;
+angulo = arctan(numerox / numeroy) * 180 / PI ;
+FinSi ;
+FinSi ;
+Si angulo < 0 entonces ;
+angulo = angulo * -1 ;
+FinSi ;
+
+//Determinar el rumbo
+Si numeroy >= 0 entonces ;
+vertical = "N" ;
+Sino ;
+vertical = "S" ;
+FinSi ;
+Si numerox >= 0 entonces ;
+horizontal = "E" ;
+Sino ;
+horizontal = "O" ;
+FinSi ;
+geoy = vertical + " " + angulo + "° " + horizontal ;
+
+//Mostrar el resultado
+Escribir "La coordenada geografica es (" + geox + "; " + geoy + ")" ;
+FinSi ;
+
+Sino ;
+Escribir "Formato no valido, use (x;y)" ;
+FinSi ;
+
+FinSi ;
+Mientras coordenada != "salir" ;
+
+Escribir "Programa finalizado" ;
+Fin
