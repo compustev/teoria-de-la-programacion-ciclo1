@@ -1,31 +1,30 @@
-# APE 6 - Aplicación de estructuras condicionales
+# APE 6 - Primera fase: análisis y diseño del cálculo de notas
 
 ## Descripción
-Esta práctica trata sobre el uso de estructuras condicionales para calcular la nota final de un estudiante, clasificar su rendimiento académico y determinar si aprueba o reprueba.
+Esta práctica corresponde a la primera fase del trabajo sobre el cálculo de la nota final de un estudiante. En esta etapa se analiza el problema y se plantea su solución mediante pseudocódigo. La implementación en Java se desarrolla en la APE 7.
 
 ## Objetivo
-Comprender y aplicar las estructuras condicionales simples, dobles y múltiples en la resolución de un problema.
+Analizar el problema y diseñar un algoritmo que permita validar las notas, calcular la nota final, clasificar el rendimiento y determinar el estado académico del estudiante.
 
 ## Contenido de la carpeta
-- **APE_6.pdf:** reporte técnico de la práctica, con el análisis del problema, pseudocódigo, preguntas de control, conclusiones y recomendaciones.
-- **Algoritmo_APE6.txt:** pseudocódigo con los pasos para resolver el cálculo de la nota final.
+- **APE_6.pdf:** documento de la primera fase, con el desarrollo y análisis de la actividad.
+- **Algoritmo_APE6.txt:** pseudocódigo que representa los pasos de la solución.
 
-## Funcionamiento del algoritmo
+## Desarrollo del algoritmo
 1. Solicita las notas individual, grupal y de evaluación final.
-2. Comprueba que las tres notas estén dentro del rango de 0 a 10.
-3. Calcula la nota final con los porcentajes establecidos: 30 %, 30 % y 40 %.
+2. Verifica que las notas estén entre 0 y 10.
+3. Calcula la nota final aplicando los porcentajes de 30 %, 30 % y 40 %.
 4. Clasifica el rendimiento como Excelente, Muy bueno, Bueno, Regular o Deficiente.
 5. Determina si el estudiante está Aprobado o Reprobado.
-6. Muestra los resultados y los mensajes correspondientes.
+6. Presenta los resultados y los mensajes correspondientes.
+
+## Relación con la APE 7
+La APE 6 contiene el análisis y diseño de la solución. En la **APE 7** se realiza la siguiente fase: la codificación del algoritmo en Java.
 
 ## Herramientas utilizadas
-- Computadora con Windows.
 - Bloc de notas para elaborar el pseudocódigo.
-- Microsoft Word para el reporte técnico.
-- Lector de archivos PDF.
-
-## Revisión
-El archivo `Algoritmo_APE6.txt` contiene pseudocódigo, no un programa Java. Para revisar el desarrollo, abrir el archivo de texto y consultar el reporte técnico en PDF.
+- Microsoft Word para el documento de la práctica.
+- Lector de PDF.
 
 ## Autor
 Steven Michael Medina G.
