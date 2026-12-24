@@ -7,10 +7,10 @@ En esta carpeta se encuentran las actividades prácticas desarrolladas durante l
 
 | Actividad | Tema | Desarrollo |
 |---|---|---|
-| [APE 6](./APE6/) | Cálculo de notas | Primera fase: análisis y pseudocódigo. |
-| [APE 7](./APE7/) | Cálculo de notas | Segunda fase: codificación en Java de la solución de la APE 6. |
-| [APE 8](./APE8/) | Coordenadas geográficas | Primera fase: análisis y pseudocódigo. |
-| [APE 9](./APE9/) | Coordenadas geográficas | Segunda fase: codificación en Java de la solución de la APE 8. |
+| [APE 6](./APE06/) | Cálculo de notas | Primera fase: análisis y pseudocódigo. |
+| [APE 7](./APE07/) | Cálculo de notas | Segunda fase: codificación en Java de la solución de la APE 6. |
+| [APE 8](./APE08/) | Coordenadas geográficas | Primera fase: análisis y pseudocódigo. |
+| [APE 9](./APE09/) | Coordenadas geográficas | Segunda fase: codificación en Java de la solución de la APE 8. |
 | [APE 10](./APE10/) | Sistema de ventas de una cafetería | Actividad independiente desarrollada en Java y acompañada de un diagrama. |
 
 ## Relación entre las fases
