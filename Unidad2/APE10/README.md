@@ -1,14 +1,16 @@
 # APE 10 - Sistema de ventas de una cafetería
 
 ## Descripción
-Esta práctica desarrolla un programa en Java para calcular las ventas de una cafetería durante un día. El programa registra los pedidos de varios clientes, calcula el valor de cada compra y obtiene el total recaudado.
+Esta práctica es un trabajo independiente de las fases desarrolladas en las APE 6-7 y APE 8-9. Consiste en crear un programa en Java para registrar las compras de varios clientes de una cafetería, calcular el valor de cada pedido y obtener el total recaudado durante el día.
 
 ## Objetivo
-Aplicar estructuras repetitivas y de selección para procesar las compras de varios clientes y calcular el total de ventas.
+Aplicar estructuras repetitivas, de selección y validación para procesar las compras de varios clientes y calcular el total de ventas.
 
 ## Contenido de la carpeta
 - **APE10.java:** código fuente del programa.
-- **Diagrama_APE10.drawio:** diagrama elaborado para representar el funcionamiento del algoritmo.
+- **Diagrama_APE10.drawio:** diagrama que representa el funcionamiento del algoritmo.
+
+> Esta práctica no contiene un PDF en la carpeta; el material disponible es el código fuente y el diagrama.
 
 ## Productos y precios
 | Producto | Precio |
@@ -35,7 +37,7 @@ Aplicar estructuras repetitivas y de selección para procesar las compras de var
 ## Requisitos
 - Tener instalado Java JDK.
 - Disponer de una terminal o consola de comandos.
-- Tener un programa compatible con archivos Draw.io para visualizar el diagrama, si se desea revisarlo.
+- Contar con un programa compatible con Draw.io para visualizar el diagrama, si se desea revisarlo.
 
 ## Cómo ejecutar
 Abrir la terminal dentro de la carpeta `APE10` y ejecutar:
