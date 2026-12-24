@@ -1,14 +1,14 @@
-# APE 7 - Aplicación de estructuras condicionales en Java
+# APE 7 - Segunda fase: codificación del cálculo de notas en Java
 
 ## Descripción
-Esta práctica desarrolla en Java el cálculo de la nota final de un estudiante mediante estructuras condicionales. El programa valida las notas, calcula el promedio ponderado, clasifica el rendimiento y determina el estado académico.
+Esta práctica corresponde a la segunda fase del trabajo iniciado en la APE 6. Consiste en llevar a código Java el algoritmo diseñado anteriormente para calcular la nota final de un estudiante y determinar su rendimiento académico.
 
 ## Objetivo
-Aplicar estructuras condicionales simples, dobles y múltiples para resolver un problema mediante un programa.
+Implementar en Java la solución planteada en la APE 6, utilizando estructuras condicionales para validar y procesar las notas.
 
 ## Contenido de la carpeta
-- **APE.7.pdf:** reporte técnico de la práctica.
-- **APE7.Java:** código fuente del programa en Java.
+- **APE.7.pdf:** documento correspondiente a esta fase de la práctica.
+- **APE7.Java:** código fuente del programa.
 
 ## Funcionamiento del programa
 1. Solicita la nota individual, la nota del trabajo grupal y la nota de la evaluación final.
@@ -19,6 +19,11 @@ Aplicar estructuras condicionales simples, dobles y múltiples para resolver un 
 6. Muestra mensajes adicionales según el resultado.
 
 Si alguna nota está fuera del rango permitido, muestra un mensaje indicando que las notas no son válidas.
+
+## Estructuras utilizadas
+- **if:** permite evaluar las condiciones y validar las notas.
+- **if - else if - else:** permite clasificar el rendimiento académico.
+- **Constantes:** almacenan los porcentajes y la nota mínima de aprobación.
 
 ## Requisitos
 - Tener instalado Java JDK.
@@ -32,8 +37,8 @@ javac APE7.Java
 java APE7
 ```
 
-## Ejemplo de datos
-Se pueden ingresar tres notas entre 0 y 10 para comprobar el cálculo, la clasificación del rendimiento y el estado académico.
+## Relación con la APE 6
+La APE 6 presenta el análisis y pseudocódigo; esta APE 7 contiene la implementación en Java de esa solución.
 
 ## Autor
 Steven Michael Medina G.
